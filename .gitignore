@@ -1,0 +1,10 @@
+
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Data & model checkpoints
+data/
+*.pth
+*.pt
